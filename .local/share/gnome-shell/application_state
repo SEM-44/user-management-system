@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
 <application-state>
   <context id="">
-    <application id="firefox_firefox.desktop" score="2535.875" last-seen="1776717778"/>
+    <application id="firefox_firefox.desktop" score="2759.875" last-seen="1776722145"/>
     <application id="snap-store_snap-store.desktop" score="0.6875" last-seen="1775692437"/>
     <application id="snapd-desktop-integration_snapd-desktop-integration.desktop" score="0" last-seen="0"/>
     <application id="gnome-initial-setup.desktop" score="0.5" last-seen="1775692429"/>
-    <application id="org.gnome.Terminal.desktop" score="16731.75" last-seen="1776717774"/>
+    <application id="org.gnome.Terminal.desktop" score="17139.75" last-seen="1776722297"/>
     <application id="update-manager.desktop" score="30.8125" last-seen="1776717469"/>
     <application id="org.gnome.Settings.desktop" score="0" last-seen="1776369684"/>
   </context>
